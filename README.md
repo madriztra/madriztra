@@ -16,11 +16,11 @@
 
 </div>
 
-```ansi
-[32m╔══════════════════════════════════════════════════════════════╗
+```
+╔══════════════════════════════════════════════════════════════╗
 ║   Welcome to the terminal of madriztra // Shinki ID           ║
 ║   "Break it to understand it. Build it to secure it."         ║
-╚══════════════════════════════════════════════════════════════╝[0m
+╚══════════════════════════════════════════════════════════════╝
 ```
 
 ## 💻 `whoami`
@@ -94,14 +94,6 @@
 <br/>
 
 <img src="https://streak-stats.demolab.com?user=madriztra&theme=dark&hide_border=true&background=010409&ring=00FF41&fire=00F0FF&currStreakLabel=00FF41&sideLabels=00FF41&dates=8b949e&stroke=00FF41" />
-
-</div>
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=madriztra&bg_color=010409&color=00FF41&line=00F0FF&point=00FF41&area=true&area_color=00FF41&hide_border=true&custom_title=Contribution%20Activity%20//%20madriztra" />
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=madriztra&theme=matrix&no-frame=true&no-bg=true&column=7&margin-w=8&margin-h=8" />
 
 </div>
 
