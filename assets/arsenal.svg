@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 338" width="900" height="338" font-family="'Courier New',monospace">
+<rect x="1" y="1" width="898" height="336" rx="12" fill="#0d1117" stroke="#1f6f3a" stroke-opacity="0.6"/>
+<rect x="1" y="1" width="898" height="46" rx="12" fill="#010409"/>
+<rect x="1" y="36" width="898" height="12" fill="#010409"/>
+<line x1="1" y1="46" x2="899" y2="46" stroke="#1f2630"/>
+<circle cx="26" cy="23" r="7" fill="#ff5f56"/>
+<circle cx="50" cy="23" r="7" fill="#ffbd2e"/>
+<circle cx="74" cy="23" r="7" fill="#27c93f"/>
+<text x="450" y="28" text-anchor="middle" fill="#6e7681" font-size="14" letter-spacing="1">madriztra@bughunter: ~/scan</text>
+<text x="26" y="83" font-size="17"><tspan fill="#00ff41" xml:space="preserve">┌──(</tspan><tspan fill="#d4ff00" xml:space="preserve">madriztra@bughunter</tspan><tspan fill="#00ff41" xml:space="preserve">)-[~]</tspan></text>
+<text x="26" y="108" font-size="17"><tspan fill="#00ff41" xml:space="preserve">└─$ </tspan><tspan fill="#e6edf3" xml:space="preserve">nmap -sV arsenal.local</tspan></text>
+<text x="26" y="158" font-size="17"><tspan fill="#6e7681" xml:space="preserve">  PORT      STATE   SERVICE</tspan></text>
+<text x="26" y="183" font-size="17"><tspan fill="#d4ff00" xml:space="preserve">  3000/tcp  </tspan><tspan fill="#00ff41" xml:space="preserve">open    </tspan><tspan fill="#00f0ff" xml:space="preserve">frontend   </tspan><tspan fill="#e6edf3" xml:space="preserve">TypeScript, React, Next.js, Vue, Tailwind</tspan></text>
+<text x="26" y="208" font-size="17"><tspan fill="#d4ff00" xml:space="preserve">  8080/tcp  </tspan><tspan fill="#00ff41" xml:space="preserve">open    </tspan><tspan fill="#00f0ff" xml:space="preserve">backend    </tspan><tspan fill="#e6edf3" xml:space="preserve">Node.js, Express, PHP, Laravel, Python</tspan></text>
+<text x="26" y="233" font-size="17"><tspan fill="#d4ff00" xml:space="preserve">  5432/tcp  </tspan><tspan fill="#00ff41" xml:space="preserve">open    </tspan><tspan fill="#00f0ff" xml:space="preserve">database   </tspan><tspan fill="#e6edf3" xml:space="preserve">MySQL</tspan></text>
+<text x="26" y="258" font-size="17"><tspan fill="#d4ff00" xml:space="preserve">  1337/tcp  </tspan><tspan fill="#00ff41" xml:space="preserve">open    </tspan><tspan fill="#00f0ff" xml:space="preserve">security   </tspan><tspan fill="#e6edf3" xml:space="preserve">Kali, Burp Suite, Wireshark, Nmap, Linux</tspan></text>
+<text x="26" y="308" font-size="17"><tspan fill="#8b949e" xml:space="preserve">  Nmap done: 1 host up, 4 services fingerprinted</tspan></text>
+</svg>
