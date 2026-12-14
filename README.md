@@ -57,7 +57,7 @@
 ### `> ./contribution_snake.sh`
 
 <div align="center">
-<img width="100%" alt="contribution snake" src="https://raw.githubusercontent.com/madriztra/madriztra/output/snake-dark.svg?v=2" />
+<img width="100%" alt="contribution snake" src="https://raw.githubusercontent.com/madriztra/madriztra/output/snake-dark.svg?v=3" />
 <img width="100%" src="https://raw.githubusercontent.com/madriztra/madriztra/main/assets/divider.svg" />
 </div>
 
