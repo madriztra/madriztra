@@ -1,128 +1,133 @@
-<!-- HEADER -->
+<!-- ░▒▓█ CYBER HEADER █▓▒░ -->
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:5D5FEF,100:00C2FF&height=200&section=header&text=Muhammad%20Rizki%20Syahputra&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Bug%20Hunter%20%7C%20Penetration%20Tester&descSize=18&descAlignY=58" />
-
-<a href="https://github.com/madriztra?tab=followers">
-  <img src="https://img.shields.io/github/followers/madriztra?label=Followers&style=for-the-badge&color=5D5FEF&logo=github" />
-</a>
-<img src="https://komarev.com/ghpvc/?username=madriztra&label=Profile%20Views&style=for-the-badge&color=00C2FF" />
-
-<br/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:010409,50:003B1E,100:00FF41&height=210&section=header&text=root@madriztra:~%23&fontSize=42&fontColor=00FF41&animation=fadeIn&fontAlignY=38&desc=%5B+Full-Stack+Developer+%7C+Bug+Hunter+%7C+Penetration+Tester+%5D&descSize=16&descAlignY=60&descColor=00F0FF" />
 
 <a href="https://readme-typing-svg.demolab.com">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00C2FF&center=true&vCenter=true&width=600&lines=FullStack+Web+Developer+%F0%9F%91%A8%E2%80%8D%F0%9F%92%BB;Bug+Hunter+%2F+Penetration+Tester+%F0%9F%9B%A1%EF%B8%8F;Music+Producer+as+Shinki+ID+%F0%9F%8E%B5;Always+learning+something+new+%F0%9F%9A%80" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=800&color=00FF41&center=true&vCenter=true&width=650&lines=%24+initializing+madriztra.sh+...;%3E+access+granted+%E2%9C%94;%3E+exploiting+bugs%2C+shipping+code;%3E+hunting+vulnerabilities+%F0%9F%9B%A1%EF%B8%8F;%3E+producing+beats+as+Shinki+ID+%F0%9F%8E%A7" />
 </a>
+
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=madriztra&label=VISITORS&style=flat-square&color=00FF41&labelColor=010409" />
+<a href="https://github.com/madriztra?tab=followers"><img src="https://img.shields.io/github/followers/madriztra?label=FOLLOWERS&style=flat-square&color=00FF41&labelColor=010409&logo=github" /></a>
+<img src="https://img.shields.io/badge/STATUS-ONLINE-00FF41?style=flat-square&labelColor=010409" />
+<img src="https://img.shields.io/badge/LOCATION-ID__Riau-00F0FF?style=flat-square&labelColor=010409" />
 
 </div>
 
----
-
-## 👋 About Me
-
-```python
-class Rizki:
-    def __init__(self):
-        self.name     = "Muhammad Rizki Syahputra"
-        self.alias    = "madriztra / Shinki ID"
-        self.location = "Pekanbaru, Riau, Indonesia 🇮🇩"
-        self.school   = "Islamic University of Riau"
-        self.roles    = ["Full-Stack Developer", "Bug Hunter", "Pentester"]
-        self.learning = ["Next.js", "Laravel", "Cyber Security"]
-        self.fun_fact = "I produce & remix music 🎧 (Spotify Artist: Shinki ID)"
-
-    def say_hi(self):
-        print("Thanks for dropping by — let's build something cool!")
+```ansi
+[32m╔══════════════════════════════════════════════════════════════╗
+║   Welcome to the terminal of madriztra // Shinki ID           ║
+║   "Break it to understand it. Build it to secure it."         ║
+╚══════════════════════════════════════════════════════════════╝[0m
 ```
 
-- 🔭 Currently studying at **Islamic University of Riau**
-- 🌱 Learning **Next.js**, **Laravel**, and **Cyber Security**
-- 🛡️ I build security tooling — check out [**Asta-Scanner-V1**](https://github.com/madriztra/Asta-Scanner-V1)
-- 🎵 Music producer with a Spotify Artist account — **Shinki ID**
-- 📫 Reach me: **madriztra@gmail.com**
+## 💻 `whoami`
 
----
+```bash
+┌──(madriztra㉿bughunter)-[~]
+└─$ cat /etc/profile
 
-## 🛠️ Tech Stack
+  NAME        : Muhammad Rizki Syahputra
+  ALIAS       : madriztra  //  Shinki ID
+  ROLE        : Full-Stack Developer | Bug Hunter | Pentester
+  LOCATION    : Pekanbaru, Riau, Indonesia  🇮🇩
+  ORG         : BugHunter ID
+  EDUCATION   : Islamic University of Riau
+  LEARNING    : Next.js · Laravel · Cyber Security
+  FUN_FACT    : music producer 🎧 (Spotify Artist: Shinki ID)
 
-### Frontend
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white)
+┌──(madriztra㉿bughunter)-[~]
+└─$ ./contact.sh
 
-### Backend
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+  [+] portfolio ...... https://madriztra.netlify.app/
+  [+] email .......... madriztra@gmail.com
+  [+] status ......... open to collabs & bug bounty 🐛
+```
 
-### Security & Tools
-![Kali](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
-![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+## 🛡️ `nmap -sV arsenal.local`
 
----
+```bash
+┌──(madriztra㉿bughunter)-[~]
+└─$ nmap -sV arsenal.local
 
-## 📊 GitHub Stats
+  PORT      STATE   SERVICE
+  3000/tcp  open    frontend   TypeScript, React, Next.js, Vue
+  8080/tcp  open    backend    Node.js, Express, PHP, Laravel, Python
+  5432/tcp  open    database   MySQL
+  1337/tcp  open    security   Kali, Burp Suite, Wireshark, Nmap, Linux
+```
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=madriztra&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&bg_color=0D1117&title_color=00C2FF&icon_color=5D5FEF" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=madriztra&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00C2FF&langs_count=8" />
-
+![TypeScript](https://img.shields.io/badge/TypeScript-010409?style=for-the-badge&logo=typescript&logoColor=00FF41)
+![JavaScript](https://img.shields.io/badge/JavaScript-010409?style=for-the-badge&logo=javascript&logoColor=00FF41)
+![React](https://img.shields.io/badge/React-010409?style=for-the-badge&logo=react&logoColor=00FF41)
+![Next.js](https://img.shields.io/badge/Next.js-010409?style=for-the-badge&logo=nextdotjs&logoColor=00FF41)
+![Vue](https://img.shields.io/badge/Vue.js-010409?style=for-the-badge&logo=vuedotjs&logoColor=00FF41)
+![Tailwind](https://img.shields.io/badge/Tailwind-010409?style=for-the-badge&logo=tailwindcss&logoColor=00FF41)
 <br/>
-
-<img src="https://streak-stats.demolab.com?user=madriztra&theme=tokyonight&hide_border=true&background=0D1117&ring=00C2FF&fire=5D5FEF&currStreakLabel=00C2FF" />
-
+![Node](https://img.shields.io/badge/Node.js-010409?style=for-the-badge&logo=nodedotjs&logoColor=00FF41)
+![Express](https://img.shields.io/badge/Express-010409?style=for-the-badge&logo=express&logoColor=00FF41)
+![PHP](https://img.shields.io/badge/PHP-010409?style=for-the-badge&logo=php&logoColor=00FF41)
+![Laravel](https://img.shields.io/badge/Laravel-010409?style=for-the-badge&logo=laravel&logoColor=00FF41)
+![Python](https://img.shields.io/badge/Python-010409?style=for-the-badge&logo=python&logoColor=00FF41)
+![MySQL](https://img.shields.io/badge/MySQL-010409?style=for-the-badge&logo=mysql&logoColor=00FF41)
 <br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=madriztra&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=8" />
+![Kali](https://img.shields.io/badge/Kali_Linux-010409?style=for-the-badge&logo=kalilinux&logoColor=00F0FF)
+![Burp](https://img.shields.io/badge/Burp_Suite-010409?style=for-the-badge&logo=burpsuite&logoColor=00F0FF)
+![Wireshark](https://img.shields.io/badge/Wireshark-010409?style=for-the-badge&logo=wireshark&logoColor=00F0FF)
+![Linux](https://img.shields.io/badge/Linux-010409?style=for-the-badge&logo=linux&logoColor=00F0FF)
+![Git](https://img.shields.io/badge/Git-010409?style=for-the-badge&logo=git&logoColor=00F0FF)
+![Docker](https://img.shields.io/badge/Docker-010409?style=for-the-badge&logo=docker&logoColor=00F0FF)
 
 </div>
 
----
+## 📡 `./scan_stats.sh`
 
-## 🚀 Featured Projects
+<div align="center">
 
-| Project | Description | Stack |
-|---------|-------------|-------|
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=madriztra&show_icons=true&theme=chartreuse-dark&hide_border=true&count_private=true&bg_color=010409&title_color=00FF41&icon_color=00F0FF&text_color=c9d1d9" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=madriztra&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=010409&title_color=00FF41&text_color=c9d1d9&langs_count=8" />
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=madriztra&theme=dark&hide_border=true&background=010409&ring=00FF41&fire=00F0FF&currStreakLabel=00FF41&sideLabels=00FF41&dates=8b949e&stroke=00FF41" />
+
+</div>
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=madriztra&bg_color=010409&color=00FF41&line=00F0FF&point=00FF41&area=true&area_color=00FF41&hide_border=true&custom_title=Contribution%20Activity%20//%20madriztra" />
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=madriztra&theme=matrix&no-frame=true&no-bg=true&column=7&margin-w=8&margin-h=8" />
+
+</div>
+
+## 🔓 `./featured_exploits.sh`
+
+| Repo | Payload | Stack |
+|------|---------|-------|
 | [**Asta-Scanner-V1**](https://github.com/madriztra/Asta-Scanner-V1) | Web recon & vulnerability-assessment tool | `Python` |
-| [**rizki-portfolio**](https://github.com/madriztra/rizki-portfolio) | Cyber-security & full-stack dev portfolio | `Next.js` `Tailwind` `Framer Motion` |
+| [**rizki-portfolio**](https://github.com/madriztra/rizki-portfolio) | Cyber-security & full-stack dev portfolio | `Next.js` `Tailwind` `Framer` |
 
----
-
-## 🌐 Connect With Me
+## 🌐 `./connect.sh`
 
 <div align="center">
 
-<a href="https://madriztra.netlify.app/">
-  <img src="https://img.shields.io/badge/Portfolio-00C2FF?style=for-the-badge&logo=netlify&logoColor=white" />
-</a>
-<a href="https://www.youtube.com/@shinkilofi">
-  <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" />
-</a>
-<a href="https://open.spotify.com/">
-  <img src="https://img.shields.io/badge/Spotify_(Shinki_ID)-1DB954?style=for-the-badge&logo=spotify&logoColor=white" />
-</a>
-<img src="https://img.shields.io/badge/Discord_@shinkilofi-5865F2?style=for-the-badge&logo=discord&logoColor=white" />
-<a href="mailto:madriztra@gmail.com">
-  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
+<a href="https://madriztra.netlify.app/"><img src="https://img.shields.io/badge/PORTFOLIO-010409?style=for-the-badge&logo=netlify&logoColor=00FF41" /></a>
+<a href="https://www.youtube.com/@shinkilofi"><img src="https://img.shields.io/badge/YOUTUBE-010409?style=for-the-badge&logo=youtube&logoColor=FF0000" /></a>
+<img src="https://img.shields.io/badge/SPOTIFY__Shinki_ID-010409?style=for-the-badge&logo=spotify&logoColor=1DB954" />
+<img src="https://img.shields.io/badge/DISCORD__@shinkilofi-010409?style=for-the-badge&logo=discord&logoColor=5865F2" />
+<a href="mailto:madriztra@gmail.com"><img src="https://img.shields.io/badge/EMAIL-010409?style=for-the-badge&logo=gmail&logoColor=EA4335" /></a>
 
 </div>
 
----
-
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00C2FF,100:5D5FEF&height=120&section=footer" />
-  <sub>⭐ From <a href="https://github.com/madriztra">madriztra</a> — thanks for visiting!</sub>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00FF41,50:003B1E,100:010409&height=120&section=footer&text=connection%20terminated.&fontSize=16&fontColor=00FF41&fontAlignY=70" />
+
+<sub><code>exit code 0</code> — thanks for scanning <a href="https://github.com/madriztra">@madriztra</a> 🟢</sub>
+
 </div>
