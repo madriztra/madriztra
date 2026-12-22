@@ -74,6 +74,17 @@
 
 </div>
 
+### `> ./support.sh`
+
+<div align="center">
+
+<a href="https://saweria.co/Madriztra"><img height="52" alt="Support madriztra on Saweria" src="https://raw.githubusercontent.com/madriztra/madriztra/main/assets/saweria.png" /></a>
+<a href="https://github.com/sponsors/madriztra"><img height="52" alt="Sponsor madriztra on GitHub" src="https://raw.githubusercontent.com/madriztra/madriztra/main/assets/github-sponsors.png" /></a>
+
+<img width="100%" src="https://raw.githubusercontent.com/madriztra/madriztra/main/assets/divider.svg" />
+
+</div>
+
 ### `> ./connect.sh`
 
 <div align="center">
