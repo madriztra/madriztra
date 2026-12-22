@@ -1,10 +1,10 @@
-<p align="center"><img src="assets/header.svg" width="100%" alt="Muhammad Rizki Syahputra, full-stack developer, bug hunter, and penetration tester"></p>
+<p align="center"><img src="assets/header-fuji.svg" width="100%" alt="Muhammad Rizki Syahputra, full-stack developer, bug hunter, and pentester"></p>
 
 <p align="center">I build small, fast Windows apps in Rust from Pekanbaru, Indonesia, and make music as Shinki ID.</p>
 
 <p align="center">
-  <a href="https://github.com/madriztra/Madify"><img src="assets/card-madify.svg" alt="Madify, a lightweight web browser for Windows 10 and 11" width="365"></a>
-  <a href="https://github.com/madriztra/MadNotch"><img src="assets/card-madnotch.svg" alt="MadNotch, an iPhone-style notch for Windows with music and synced lyrics" width="365"></a>
+  <a href="https://github.com/madriztra/Madify"><img src="assets/app-madify.svg" alt="Madify, a lightweight web browser for Windows 10 and 11" width="365"></a>
+  <a href="https://github.com/madriztra/MadNotch"><img src="assets/app-madnotch.svg" alt="MadNotch, an iPhone-style notch for Windows with music and synced lyrics" width="365"></a>
 </p>
 
 <p align="center">
