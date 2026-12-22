@@ -20,5 +20,4 @@
 
 <p align="center">
   <a href="https://saweria.co/Madriztra"><img src="assets/pill-saweria.svg" alt="Support on Saweria"></a>
-  <a href="https://github.com/sponsors/madriztra"><img src="assets/pill-sponsors.svg" alt="Sponsor on GitHub"></a>
 </p>
