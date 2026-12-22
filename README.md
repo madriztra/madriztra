@@ -20,4 +20,5 @@
 
 <p align="center">
   <a href="https://saweria.co/Madriztra"><img src="assets/pill-saweria.svg" alt="Support on Saweria"></a>
+  <a href="https://paypal.me/shinklofi"><img src="assets/pill-paypal.svg" alt="Support on PayPal"></a>
 </p>
