@@ -1,22 +1,24 @@
-# Hi, I'm Rizki 👋
+<p align="center"><img src="assets/header.svg" width="100%" alt="Muhammad Rizki Syahputra, full-stack developer, bug hunter, and penetration tester"></p>
 
-Full-stack developer, bug hunter, and penetration tester from Pekanbaru, Indonesia. I build small, fast Windows apps in Rust, and I make music as Shinki ID.
+<p align="center">I build small, fast Windows apps in Rust from Pekanbaru, Indonesia, and make music as Shinki ID.</p>
 
-## Projects
+<p align="center">
+  <a href="https://github.com/madriztra/Madify"><img src="assets/card-madify.svg" alt="Madify, a lightweight web browser for Windows 10 and 11" width="365"></a>
+  <a href="https://github.com/madriztra/MadNotch"><img src="assets/card-madnotch.svg" alt="MadNotch, an iPhone-style notch for Windows with music and synced lyrics" width="365"></a>
+</p>
 
-- **[Madify](https://github.com/madriztra/Madify)**: a lightweight web browser for Windows 10 and 11
-- **[MadNotch](https://github.com/madriztra/MadNotch)**: an iPhone-style notch for Windows, with music controls and synced lyrics
-- **[Asta-Scanner-V1](https://github.com/madriztra/Asta-Scanner-V1)**: a web scanning tool for security testing
+<p align="center">
+  <a href="https://me.madzeee.com/"><img src="assets/pill-website.svg" alt="Website"></a>
+  <a href="https://youtube.com/@shinkilofi"><img src="assets/pill-youtube.svg" alt="YouTube"></a>
+  <a href="https://open.spotify.com/artist/2VcZj0AtRVGWflTr2I6MYd"><img src="assets/pill-spotify.svg" alt="Spotify"></a>
+  <img src="assets/pill-discord.svg" alt="Discord: shinkilofi">
+</p>
 
-## Tools
+<p align="center">Rust · TypeScript · React · Next.js · Laravel · Python · Burp Suite · Kali Linux</p>
 
-Rust, TypeScript, React, Next.js, Laravel, Python, Burp Suite, Kali Linux
+<p align="center"><b>Support my work</b></p>
 
-## Contact
-
-[Website](https://me.madzeee.com/) · [YouTube](https://youtube.com/@shinkilofi) · [Spotify](https://open.spotify.com/artist/2VcZj0AtRVGWflTr2I6MYd) · [Email](mailto:madriztra@gmail.com) · Discord: `@shinkilofi`
-
-## Support my work
-
-<a href="https://saweria.co/Madriztra"><img height="44" alt="Support madriztra on Saweria" src="assets/saweria.png"></a>
-<a href="https://github.com/sponsors/madriztra"><img height="44" alt="Sponsor madriztra on GitHub" src="assets/github-sponsors.png"></a>
+<p align="center">
+  <a href="https://saweria.co/Madriztra"><img src="assets/pill-saweria.svg" alt="Support on Saweria"></a>
+  <a href="https://github.com/sponsors/madriztra"><img src="assets/pill-sponsors.svg" alt="Sponsor on GitHub"></a>
+</p>
