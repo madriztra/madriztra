@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/header-fuji.svg" width="100%" alt="Muhammad Rizki Syahputra, full-stack developer, bug hunter, and pentester"></p>
+<p align="center"><img src="assets/header-fuji-animated.svg" width="100%" alt="Muhammad Rizki Syahputra, full-stack developer, bug hunter, and pentester"></p>
 
 <p align="center">I build small, fast Windows apps in Rust from Pekanbaru, Indonesia, and make music as Shinki ID.</p>
 
