@@ -1,11 +1,6 @@
-<p align="center"><img src="assets/header-fuji-animated.svg" width="100%" alt="Muhammad Rizki Syahputra, full-stack developer, bug hunter, and pentester"></p>
+<p align="center"><a href="https://me.madzeee.com/"><img src="assets/header.webp" width="100%" alt="Muhammad Rizki Syahputra, full stack developer and cyber security researcher in Pekanbaru, Indonesia"></a></p>
 
-<p align="center">I build small, fast Windows apps in Rust from Pekanbaru, Indonesia, and make music as Shinki ID.</p>
-
-<p align="center">
-  <a href="https://github.com/madriztra/Madify"><img src="assets/app-madify.svg" alt="Madify, a lightweight web browser for Windows 10 and 11" width="365"></a>
-  <a href="https://github.com/madriztra/MadNotch"><img src="assets/app-madnotch.svg" alt="MadNotch, an iPhone-style notch for Windows with music and synced lyrics" width="365"></a>
-</p>
+<p align="center">I build small, fast Windows apps in Rust, make web apps, and look for holes in websites. I also make music as Shinki ID.</p>
 
 <p align="center">
   <a href="https://me.madzeee.com/"><img src="assets/pill-website.svg" alt="Website"></a>
@@ -14,11 +9,26 @@
   <img src="assets/pill-discord.svg" alt="Discord: shinkilofi">
 </p>
 
-<p align="center">Rust · TypeScript · React · Next.js · Laravel · Python · Burp Suite · Kali Linux</p>
+## Work
 
-<p align="center"><b>Support my work</b></p>
+<p align="center">
+  <a href="https://github.com/madriztra/Madify"><img src="assets/card-madify.webp" width="49%" alt="Madify, a lightweight web browser for Windows, written in Rust"></a>
+  <a href="https://github.com/madriztra/MadNotch"><img src="assets/card-madnotch.webp" width="49%" alt="MadNotch, an iPhone-style notch for Windows, written in Rust"></a>
+  <a href="https://me.madzeee.com/work/madstore/"><img src="assets/card-madstore.webp" width="49%" alt="MADSTORE, a game top-up and rank boosting store"></a>
+  <a href="https://me.madzeee.com/work/employee/"><img src="assets/card-employee.webp" width="49%" alt="Employee, staff and shift management for cafes and restaurants"></a>
+  <a href="https://me.madzeee.com/work/pos/"><img src="assets/card-pos.webp" width="49%" alt="F&amp;B POS, a point of sale with recipe-based inventory"></a>
+  <a href="https://me.madzeee.com/work/aniflix/"><img src="assets/card-aniflix.webp" width="49%" alt="Aniflix, an anime streaming platform"></a>
+</p>
+
+## What I work with
+
+<p align="center"><img src="assets/marquee.svg" width="100%" alt="Next.js, React, TypeScript, JavaScript, Tailwind CSS, Node.js, Express, Laravel, MongoDB, MySQL, PHP, Python, Rust, Kali Linux, Burp Suite, Nmap, Nuclei, Metasploit, SQLmap, ZAP, Wireshark and more"></p>
+
+## Support my work
 
 <p align="center">
   <a href="https://saweria.co/Madriztra"><img src="assets/pill-saweria.svg" alt="Support on Saweria"></a>
   <a href="https://paypal.me/shinklofi"><img src="assets/pill-paypal.svg" alt="Support on PayPal"></a>
 </p>
+
+<p align="center"><a href="https://me.madzeee.com/#contact"><img src="assets/footer.webp" width="100%" alt="Have a website to test or an app to build? me.madzeee.com"></a></p>
